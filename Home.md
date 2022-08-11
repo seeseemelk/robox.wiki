@@ -2,6 +2,10 @@ English version below.
 
 # Welkom op de robox wiki!
 
+Demo filmpjes en foto's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
+![image](https://user-images.githubusercontent.com/90900211/184258225-6ef58c93-f3bc-4289-9f20-ec08e9333bcc.png)
+![image](https://user-images.githubusercontent.com/90900211/184258249-c0871318-caa7-4416-8688-7968ae248379.png)
+
 De bouwinstructies en de handleiding van de luidspreker vind je hier:
 [Bouwinstructies en handleiding](https://github.com/seeseemelk/robox/wiki/Instruction-manual-and-building-manual)
 
@@ -9,7 +13,12 @@ Informatie over de hardware vind je hier:
 
 Informatie over de firmware vind je hier:
 [Firmware bestanden](https://github.com/seeseemelk/robox/tree/master)
+
 # Welcome to the robox wiki!
+
+Demo filmpjes en foto's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
+![image](https://user-images.githubusercontent.com/90900211/184258225-6ef58c93-f3bc-4289-9f20-ec08e9333bcc.png)
+![image](https://user-images.githubusercontent.com/90900211/184258249-c0871318-caa7-4416-8688-7968ae248379.png)
 
 The building instructions and manual can be found here::
 [Building instructions and manual](https://github.com/seeseemelk/robox/wiki/Instruction-manual-and-building-manual)
