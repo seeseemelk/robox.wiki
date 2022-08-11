@@ -3,11 +3,11 @@ English version below:
 De bouwinstructies kan je hier downloaden:
 [Bouwinstructies](https://github.com/seeseemelk/robox/blob/master/documentation/Instruction%20manuals/Stappenplan%20solderen%20v3.pdf)
 
+Handleiding:
+
 Demo filmpjes en foto's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
 ![image](https://user-images.githubusercontent.com/90900211/184258225-6ef58c93-f3bc-4289-9f20-ec08e9333bcc.png)
 ![image](https://user-images.githubusercontent.com/90900211/184258249-c0871318-caa7-4416-8688-7968ae248379.png)
-
-Handleiding:
 
 ![image](https://user-images.githubusercontent.com/90900211/184253650-2aa46306-f0bb-465a-9851-bf17d924df9a.png)
 ![image](https://user-images.githubusercontent.com/90900211/184253742-815ec401-98da-40be-88dd-5d8f9c348b0d.png)
