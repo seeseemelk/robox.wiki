@@ -4,6 +4,7 @@ English version below.
 
 De bouwinstructies en de handleiding van de luidspreker vind je hier:
 [Bouwinstructies en handleiding](https://github.com/seeseemelk/robox/wiki/Instruction-manual-and-building-manual)
+
 Informatie over de hardware vind je hier:
 
 Informatie over de firmware vind je hier:
