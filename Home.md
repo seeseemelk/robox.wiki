@@ -16,7 +16,7 @@ Informatie over de firmware vind je hier:
 
 # Welcome to the robox wiki!
 
-Demo filmpjes en foto's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
+Demo movies and photo's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
 ![image](https://user-images.githubusercontent.com/90900211/184258225-6ef58c93-f3bc-4289-9f20-ec08e9333bcc.png)
 ![image](https://user-images.githubusercontent.com/90900211/184258249-c0871318-caa7-4416-8688-7968ae248379.png)
 
