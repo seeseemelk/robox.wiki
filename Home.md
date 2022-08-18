@@ -13,7 +13,7 @@ Informatie over de hardware vind je hier:
 [Hardware beschrijving](https://github.com/seeseemelk/robox/wiki/Hardware-description)
 
 Informatie over de firmware vind je hier:
-[Firmware bestanden](https://github.com/seeseemelk/robox/tree/master)
+[Firmware beschrijving](https://github.com/seeseemelk/robox/wiki/Software-description)
 
 # Welcome to the robox wiki!
 
@@ -28,4 +28,4 @@ You can find information about the hardware here:
 [Hardware description](https://github.com/seeseemelk/robox/wiki/Hardware-description)
 
 You can find information about the firmware here:
-[Firmware files](https://github.com/seeseemelk/robox/tree/master)
+[Firmware description](https://github.com/seeseemelk/robox/wiki/Software-description)
