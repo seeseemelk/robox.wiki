@@ -1,5 +1,7 @@
 English version below.
 
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](YOUR_EMAIL_CODE)
+
 # Welkom op de robox wiki!
 
 Demo filmpjes en foto's: [demo filmpjes](https://github.com/seeseemelk/robox/tree/master/documentation/demo)
