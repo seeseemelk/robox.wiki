@@ -6,7 +6,7 @@ Vind je ons project leuk? Overweeg het dan om ons misschien te ondersteunen! We 
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://ko-fi.com/robox)
 
-English version below.
+**English version below.**
 
 # Welkom op de robox wiki!
 
